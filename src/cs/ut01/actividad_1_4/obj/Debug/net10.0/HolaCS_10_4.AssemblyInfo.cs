@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HolaCS_10_4")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+43ff59ab654c822cc0ca6a840e26f0ee551d74e0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cb4d248562e16165d6cc25f5251f70b28c28c82c")]
 [assembly: System.Reflection.AssemblyProductAttribute("HolaCS_10_4")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HolaCS_10_4")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

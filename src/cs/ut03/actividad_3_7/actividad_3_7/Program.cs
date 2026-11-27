@@ -8,6 +8,26 @@ class Program
         int numero = Convert.ToInt32(Console.ReadLine());
         int sumatorio = 0;
         int contador = 0;
-        //PROFESOR::usando un bucle while, completa el programa para que calcule el sumatorio de los números introducidos y lo muestre por pantalla
+
+        while (numero > 0)
+        {
+            sumatorio += numero;
+            contador++;
+            numero = Convert.ToInt32(Console.ReadLine());
+        }
+
+        Console.WriteLine($"El contador es {contador}");
+        Console.WriteLine($"El sumatorio es {sumatorio}");
+
+        if (contador > 0)
+        {
+            double media = (double)sumatorio / contador;
+            media = Math.Round(media, 4);
+            Console.WriteLine($"La media es {media}");
+        }
+        else
+        {
+            Console.WriteLine("La media es 0");
+        }
     }
 }
